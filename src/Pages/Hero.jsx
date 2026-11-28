@@ -1,5 +1,6 @@
 
 import { Link } from 'react-router-dom'
+import { ScrollReveal } from './ScrollReveal'
 import {
   ArrowRight,
   ArrowUpRight,
@@ -21,25 +22,36 @@ export const Hero = () => {
 
           {/* LEFT SIDE - CONTENT */}
           <div>
-            <div className="inline-flex items-center gap-2 bg-orange-50 text-[#e78625] px-4 py-2 rounded-full text-sm font-semibold mb-7">
+
+            <ScrollReveal direction="up" delay={50} duration={500}>
+              <div className="inline-flex items-center gap-2 bg-orange-50 text-[#e78625] px-4 py-2 rounded-full text-sm font-semibold mb-7">
               <span className="w-2 h-2 rounded-full bg-[#e78625]"></span>
               DESIGN • PRINT • BRAND
             </div>
+            </ScrollReveal>
+            
 
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#14213d] leading-tight mb-6">
+            <ScrollReveal direction="up" delay={100} duration={600}>
+              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#14213d] leading-tight mb-6">
               Bringing Your
               <span className="block text-[#e78625]">
                 Ideas To Life.
               </span>
             </h1>
+            </ScrollReveal>
 
-            <p className="text-gray-600 text-base sm:text-lg leading-relaxed max-w-xl mb-9">
+            <ScrollReveal direction="up" delay={200} duration={700}>
+              <p className="text-gray-600 text-base sm:text-lg leading-relaxed max-w-xl mb-9">
               From professional printing to creative branding solutions,
               Motek Inventions helps businesses and individuals make
               a lasting impression through quality and creativity.
             </p>
+            </ScrollReveal>          
 
-            <div className="flex flex-col sm:flex-row gap-4 mb-10">
+            
+             <ScrollReveal direction="up" delay={300} duration={800}>
+             
+               <div className="flex flex-col sm:flex-row gap-4 mb-10">
               <Link
                 to="/services"
                 className="inline-flex items-center justify-center gap-3 bg-[#e78625] hover:bg-[#cf741d] text-white px-7 py-4 rounded-md font-semibold transition-all duration-300"
@@ -56,6 +68,9 @@ export const Hero = () => {
                 <ArrowUpRight size={19} />
               </Link>
             </div>
+              
+             </ScrollReveal>
+          
 
             <div className="flex flex-wrap gap-x-6 gap-y-3 text-sm text-gray-600">
               <span className="flex items-center gap-2">

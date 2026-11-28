@@ -39,3 +39,83 @@ a {
 img {
   max-width: 100%;
 }
+
+
+/* =========================================
+   MOTEK SCROLL REVEAL ANIMATION SYSTEM
+   ========================================= */
+
+/* Base state: content starts hidden */
+.scroll-reveal {
+  opacity: 0;
+
+  /* Smooth transition between hidden and visible */
+  transition:
+    opacity var(--reveal-duration, 700ms) ease,
+    transform var(--reveal-duration, 700ms) ease;
+
+  /* Animation delay */
+  transition-delay: var(--reveal-delay, 0ms);
+
+  /* Prevent hidden content from interfering */
+  will-change: opacity, transform;
+}
+
+/* -----------------------------------------
+   HIDDEN STATES
+   ----------------------------------------- */
+
+/* Slide upward */
+.scroll-reveal.up {
+  transform: translateY(var(--reveal-distance, 40px));
+}
+
+/* Slide downward */
+.scroll-reveal.down {
+  transform: translateY(calc(var(--reveal-distance, 40px) * -1));
+}
+
+/* Slide in from the left */
+.scroll-reveal.left {
+  transform: translateX(calc(var(--reveal-distance, 40px) * -1));
+}
+
+/* Slide in from the right */
+.scroll-reveal.right {
+  transform: translateX(var(--reveal-distance, 40px));
+}
+
+/* Fade only */
+.scroll-reveal.fade {
+  transform: none;
+}
+
+/* Zoom effect */
+.scroll-reveal.zoom {
+  transform: scale(0.92);
+}
+
+/* -----------------------------------------
+   VISIBLE STATE
+   ----------------------------------------- */
+
+.scroll-reveal.revealed {
+  opacity: 1;
+  transform: translate(0, 0) scale(1);
+}
+
+/* -----------------------------------------
+   ACCESSIBILITY
+   Disable animations for visitors who prefer
+   reduced motion on their device.
+   ----------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    transition-delay: 0ms;
+    will-change: auto;
+  }
+}
