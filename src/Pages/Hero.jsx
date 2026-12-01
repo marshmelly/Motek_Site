@@ -90,7 +90,9 @@ export const Hero = () => {
             </div>
           </div>
 
-          {/* RIGHT SIDE - VISUAL PANEL */}
+          <ScrollReveal direction="right" delay={400} duration={900}>
+
+              {/* RIGHT SIDE - VISUAL PANEL */}
           <div className="relative">
             <div className="absolute -top-10 -right-8 w-40 h-40 bg-orange-200 rounded-full blur-3xl opacity-50"></div>
             <div className="absolute -bottom-10 -left-8 w-40 h-40 bg-blue-200 rounded-full blur-3xl opacity-50"></div>
@@ -151,6 +153,10 @@ export const Hero = () => {
 
             </div>
           </div>
+          
+          </ScrollReveal>
+
+        
 
         </div>
       </div>

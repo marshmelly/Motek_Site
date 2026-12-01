@@ -1,3 +1,4 @@
+import { ScrollReveal } from './ScrollReveal'
 import { Link } from 'react-router-dom'
 import {
   Target,
@@ -66,12 +67,15 @@ export const About = () => {
 
           {/* LEFT: Text introduction */}
           <div>
-
-            {/* Small section label */}
+            <ScrollReveal direction="up" delay={50} duration={200}>
+               {/* Small section label */}
             <p className="text-[#e78625] font-bold uppercase tracking-widest text-sm mb-4">
               About Motek Inventions
             </p>
+            </ScrollReveal>
 
+            <ScrollReveal direction="up" delay={100} duration={300}>
+              
             {/* Main heading
                 NOTE: Change this text to adjust the section heading. */}
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#14213d] leading-tight mb-6">
@@ -79,6 +83,10 @@ export const About = () => {
               <span className="text-[#e78625]"> Reality.</span>
             </h2>
 
+            </ScrollReveal>
+
+            <ScrollReveal direction="up" delay={200} duration={400}>
+              
             {/* Company description
                 NOTE: Replace this with the company's approved profile text.
                 Avoid adding facts that have not been confirmed. */}
@@ -94,7 +102,12 @@ export const About = () => {
               into professional visual materials that make an impression.
             </p>
 
-            {/* Link to the services page */}
+          
+            </ScrollReveal>
+
+            <ScrollReveal direction="up" delay={300} duration={500}>
+              
+                 {/* Link to the services page */}
             <Link
               to="/services"
               className="inline-flex items-center gap-3 bg-[#14213d] hover:bg-[#e78625] text-white px-6 py-3 rounded-md font-semibold transition-all duration-300"
@@ -103,9 +116,15 @@ export const About = () => {
               <ArrowRight size={18} />
             </Link>
 
-          </div>
+            </ScrollReveal>                    
 
-          {/* RIGHT: Decorative visual panel
+
+
+         
+          </div>
+          
+          <ScrollReveal direction="right" delay={250} duration={400}>
+             {/* RIGHT: Decorative visual panel
               NOTE: This is currently a designed graphic panel.
               Later, you can replace it with a real company photograph. */}
           <div className="relative">
@@ -147,6 +166,10 @@ export const About = () => {
             </div>
           </div>
 
+          </ScrollReveal>
+
+         
+
         </div>
       </div>
 
@@ -162,25 +185,38 @@ export const About = () => {
           {/* Section heading */}
           <div className="text-center max-w-2xl mx-auto mb-12">
 
-            <p className="text-[#e78625] uppercase tracking-widest font-bold text-sm mb-3">
+            <ScrollReveal direction="up" delay={100} duration={200}>
+
+              <p className="text-[#e78625] uppercase tracking-widest font-bold text-sm mb-3">
               Our Purpose
             </p>
 
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-[#14213d] mb-4">
+            </ScrollReveal>
+
+            <ScrollReveal direction="up" delay={200}  duration={300}>
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-[#14213d] mb-4">
               What Drives Us
             </h2>
+            </ScrollReveal> 
 
+            <ScrollReveal direction="up"delay={300} duration={400}>
+              
             <p className="text-gray-600 leading-relaxed">
               Our mission and vision guide the way we work,
               serve our clients, and approach every project.
             </p>
+            
+            </ScrollReveal>    
+
 
           </div>
 
           {/* Two-column mission and vision cards */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-7">
 
-            {/* Mission card */}
+            <ScrollReveal direction="left" delay={100} duration={400}>
+
+               {/* Mission card */}
             <div className="bg-white rounded-2xl p-8 sm:p-10 shadow-sm border border-gray-100">
 
               <div className="w-14 h-14 bg-orange-100 rounded-xl flex items-center justify-center mb-6">
@@ -199,6 +235,10 @@ export const About = () => {
 
             </div>
 
+            </ScrollReveal>
+
+            <ScrollReveal direction="right" delay={200} duration={400}>
+              
             {/* Vision card */}
             <div className="bg-[#14213d] rounded-2xl p-8 sm:p-10 shadow-sm">
 
@@ -216,6 +256,8 @@ export const About = () => {
               </p>
 
             </div>
+            </ScrollReveal>           
+
 
           </div>
         </div>
@@ -230,22 +272,38 @@ export const About = () => {
 
         <div className="text-center max-w-2xl mx-auto mb-12">
 
-          <p className="text-[#e78625] uppercase tracking-widest font-bold text-sm mb-3">
+          <ScrollReveal direction="up" delay={100} duration={200}>
+
+            <p className="text-[#e78625] uppercase tracking-widest font-bold text-sm mb-3">
             What We Stand For
           </p>
 
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#14213d] mb-4">
+          </ScrollReveal>
+          
+          <ScrollReveal direction="up" delay={200} duration={300}>
+            
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-[#14213d] mb-4">
             Our Core Values
           </h2>
 
-          <p className="text-gray-600 leading-relaxed">
+          </ScrollReveal>
+
+          <ScrollReveal direction="up" delay={300} duration={400}>
+            
+            <p className="text-gray-600 leading-relaxed">
             The principles that shape our work and relationships
             with our clients.
           </p>
+          
+          </ScrollReveal>         
+
+          
 
         </div>
 
-        {/* NOTE:
+        <ScrollReveal direction="up" delay={400} duration={500}>
+
+          {/* NOTE:
             map() creates one card for every item in coreValues.
             To add another value, add another object to the array above. */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -284,6 +342,8 @@ export const About = () => {
           })}
 
         </div>
+
+        </ScrollReveal>
       </div>
 
 
@@ -299,28 +359,43 @@ export const About = () => {
 
             {/* LEFT: Heading and description */}
             <div>
+              <ScrollReveal direction="up" delay={100} duration={200}>
 
-              <p className="text-orange-300 uppercase tracking-widest font-bold text-sm mb-3">
+                <p className="text-orange-300 uppercase tracking-widest font-bold text-sm mb-3">
                 The Motek Difference
               </p>
 
-              <h2 className="text-3xl sm:text-4xl font-extrabold text-white leading-tight mb-6">
+              </ScrollReveal>
+
+              
+
+              <ScrollReveal direction="up" delay={200} duration={300}>
+                
+                <h2 className="text-3xl sm:text-4xl font-extrabold text-white leading-tight mb-6">
                 Why Choose
                 <span className="text-[#e78625]"> Motek Inventions?</span>
               </h2>
+              
+              </ScrollReveal>
 
-              <p className="text-gray-300 leading-relaxed max-w-lg">
+              <ScrollReveal direction="up" delay={300} duration={400}>
+
+                 <p className="text-gray-300 leading-relaxed max-w-lg">
                 We understand that quality presentation matters.
                 We aim to deliver solutions that communicate your
                 message clearly and represent your brand professionally.
               </p>
+
+              </ScrollReveal>
 
             </div>
 
             {/* RIGHT: Reasons list */}
             <div className="space-y-5">
 
-              {/* NOTE:
+            <ScrollReveal direction="right" delay={500} duration={700}>
+
+                {/* NOTE:
                   map() displays each reason as a separate row.
                   Edit the reasons array near the top of this file. */}
               {reasons.map((reason) => (
@@ -342,6 +417,8 @@ export const About = () => {
                 </div>
 
               ))}
+              
+            </ScrollReveal>
 
             </div>
 
