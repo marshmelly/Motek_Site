@@ -6,37 +6,17 @@ import {
   MapPin,
   MessageCircle,
   Send,
-  Globe,
 } from 'lucide-react'
 
 import { ScrollReveal } from './ScrollReveal'
 
 export const Contact = () => {
 
-  // Motek's WhatsApp number
+  // IMPORTANT:
+  // Replace this with Motek's actual WhatsApp number.
+  // Kenyan format: 2547XXXXXXXX
+  // Do not include + or spaces.
   const whatsappNumber = '254729452960'
-
-  // EDIT YOUR SOCIAL MEDIA LINKS AND HANDLES HERE
-  const socialLinks = [
-    {
-      name: 'Facebook',
-      handle: '@MotekInventions',
-      url: 'https://www.facebook.com/YOUR_PAGE',
-      icon: Facebook,
-    },
-    {
-      name: 'Instagram',
-      handle: '@MotekInventions',
-      url: 'https://www.instagram.com/YOUR_USERNAME',
-      icon: Instagram,
-    },
-    {
-      name: 'LinkedIn',
-      handle: 'Motek Inventions',
-      url: 'https://www.linkedin.com/company/YOUR_PAGE',
-      icon: Linkedin,
-    },
-  ]
 
   // Store the customer's form information
   const [formData, setFormData] = useState({
@@ -61,6 +41,7 @@ export const Contact = () => {
   const handleSubmit = (event) => {
     event.preventDefault()
 
+    // Check whether the WhatsApp number has been configured
     if (!/^\d{10,15}$/.test(whatsappNumber)) {
       alert('Please configure Motek Inventions WhatsApp number first.')
       return
@@ -106,7 +87,7 @@ Thank you.
       className="w-full bg-[#f8f9fc] py-20 px-5 sm:px-8 lg:px-16 scroll-mt-24"
     >
 
-      {/* SECTION HEADING */}
+      {/* Section heading */}
       <div className="max-w-7xl mx-auto mb-14 text-center">
 
         <ScrollReveal direction="up">
@@ -128,10 +109,10 @@ Thank you.
 
       </div>
 
-      {/* CONTACT CONTENT */}
+      {/* Contact content */}
       <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16">
 
-        {/* LEFT: CONTACT INFORMATION */}
+        {/* LEFT: Contact information */}
         <ScrollReveal direction="left">
 
           <div className="bg-[#14213d] text-white rounded-2xl p-8 sm:p-10 h-full">
@@ -147,7 +128,7 @@ Thank you.
 
             <div className="space-y-8">
 
-              {/* PHONE */}
+              {/* Phone */}
               <div className="flex items-start gap-4">
 
                 <div className="bg-[#e78625] p-3 rounded-lg">
@@ -163,7 +144,7 @@ Thank you.
 
               </div>
 
-              {/* EMAIL */}
+              {/* Email */}
               <div className="flex items-start gap-4">
 
                 <div className="bg-[#e78625] p-3 rounded-lg">
@@ -179,7 +160,7 @@ Thank you.
 
               </div>
 
-              {/* LOCATION */}
+              {/* Location */}
               <div className="flex items-start gap-4">
 
                 <div className="bg-[#e78625] p-3 rounded-lg">
@@ -188,30 +169,26 @@ Thank you.
 
                 <div>
                   <h4 className="font-semibold">Our Location</h4>
-                  <p className="text-gray-300 text-sm mt-1 leading-relaxed">
-                    Nairobi, Moi Avenue, Lake Turkana Business Center,
-                    Opposite Smoothers Dishes, Shop G3.
+                  <p className="text-gray-300 text-sm mt-1">
+                    Nairobi, Moi Avenue,Lake Turkana Business Center,Opposite Smoothers Dishes, Shop G3.
                   </p>
                 </div>
 
               </div>
 
+              
+
             </div>
 
-            {/* WHATSAPP INFORMATION */}
+            {/* WhatsApp information */}
             <div className="mt-12 pt-8 border-t border-white/20">
 
               <div className="flex items-center gap-3 mb-3">
-
-                <MessageCircle
-                  className="text-[#e78625]"
-                  size={25}
-                />
+                <MessageCircle className="text-[#e78625]" size={25} />
 
                 <h4 className="font-semibold text-lg">
                   Quick WhatsApp Enquiries
                 </h4>
-
               </div>
 
               <p className="text-gray-300 text-sm leading-relaxed">
@@ -221,55 +198,13 @@ Thank you.
 
             </div>
 
-            {/* SOCIAL MEDIA SECTION */}
-            <div className="mt-10 pt-8 border-t border-white/20">
-
-              <h4 className="font-semibold text-lg mb-5">
-                Follow Us On Social Media
-              </h4>
-
-              <div className="space-y-5">
-
-                {socialLinks.map((social, index) => {
-
-                  const SocialIcon = social.icon
-
-                  return (
-                    <a
-                      key={index}
-                      href={social.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex items-center gap-4 text-gray-300 hover:text-[#e78625] transition-colors duration-300"
-                    >
-
-                      <div className="bg-white/10 p-3 rounded-lg">
-                        <SocialIcon size={21} />
-                      </div>
-
-                      <div>
-                        <h5 className="font-semibold text-white">
-                          {social.name}
-                        </h5>
-
-                        <p className="text-sm">
-                          {social.handle}
-                        </p>
-                      </div>
-
-                    </a>
-                  )
-                })}
-
-              </div>
-
-            </div>
+            
 
           </div>
 
         </ScrollReveal>
 
-        {/* RIGHT: WHATSAPP ENQUIRY FORM */}
+        {/* RIGHT: WhatsApp enquiry form */}
         <ScrollReveal direction="right" delay={150}>
 
           <div className="bg-white rounded-2xl p-8 sm:p-10 shadow-sm">
@@ -285,7 +220,7 @@ Thank you.
 
             <form onSubmit={handleSubmit} className="space-y-5">
 
-              {/* FULL NAME */}
+              {/* Full name */}
               <div>
 
                 <label className="block text-sm font-semibold text-gray-700 mb-2">
@@ -304,7 +239,7 @@ Thank you.
 
               </div>
 
-              {/* EMAIL AND PHONE */}
+              {/* Email and phone */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
 
                 <div>
@@ -345,7 +280,7 @@ Thank you.
 
               </div>
 
-              {/* SERVICE SELECTION */}
+              {/* Service selection */}
               <div>
 
                 <label className="block text-sm font-semibold text-gray-700 mb-2">
@@ -373,7 +308,7 @@ Thank you.
 
               </div>
 
-              {/* MESSAGE */}
+              {/* Message */}
               <div>
 
                 <label className="block text-sm font-semibold text-gray-700 mb-2">
@@ -392,7 +327,7 @@ Thank you.
 
               </div>
 
-              {/* WHATSAPP SUBMIT BUTTON */}
+              {/* WhatsApp submit button */}
               <button
                 type="submit"
                 className="w-full flex items-center justify-center gap-3 bg-[#e78625] hover:bg-orange-600 text-white py-4 rounded-lg font-semibold transition-colors"
