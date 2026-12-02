@@ -4,8 +4,8 @@ import {Navbar} from './Pages/Navbar'
 import { Home } from './Pages/Home'
 import { About } from './Pages/About'
 import { Services } from './Pages/Services'
-import { Portfolio} from './Pages/PreRelease_Portfolio'
-import { Contact} from './Pages/PreRelease_Contact'
+import { Portfolio} from './Pages/Portfolio'
+import { Contact} from './Pages/Contact'
 
 
 function App() {

@@ -70,9 +70,10 @@ export const Hero = () => {
             </div>
               
              </ScrollReveal>
-          
 
-            <div className="flex flex-wrap gap-x-6 gap-y-3 text-sm text-gray-600">
+             <ScrollReveal direction="up" delay={400} duration={900}>
+               
+               <div className="flex flex-wrap gap-x-6 gap-y-3 text-sm text-gray-600">
               <span className="flex items-center gap-2">
                 <CheckCircle2 size={17} className="text-[#e78625]" />
                 Quality Work
@@ -88,6 +89,10 @@ export const Hero = () => {
                 Reliable Service
               </span>
             </div>
+            
+              </ScrollReveal>       
+
+            
           </div>
 
           <ScrollReveal direction="right" delay={400} duration={900}>
@@ -153,7 +158,7 @@ export const Hero = () => {
 
             </div>
           </div>
-          
+
           </ScrollReveal>
 
         
