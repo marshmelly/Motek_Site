@@ -1,6 +1,7 @@
 
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import { ScrollReveal } from "./ScrollReveal"
 import { ArrowUpRight, Image as ImageIcon } from 'lucide-react'
 
 export const Portfolio = () => {
@@ -120,19 +121,31 @@ export const Portfolio = () => {
 
         <div className="max-w-3xl mx-auto text-center">
 
-          <p className="text-[#e78625] uppercase tracking-widest font-bold text-sm mb-4">
+          <ScrollReveal direction="up" delay={50} duration={500}>
+
+            <p className="text-[#e78625] uppercase tracking-widest font-bold text-sm mb-4">
             Our Work
           </p>
 
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#14213d] leading-tight mb-5">
+          </ScrollReveal>
+
+          <ScrollReveal direction="up" delay={100} duration={600}>
+
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#14213d] leading-tight mb-5">
             Ideas Into Reality.
           </h1>
 
-          <p className="text-gray-600 text-base sm:text-lg leading-relaxed">
+          </ScrollReveal>
+
+         <ScrollReveal direction="up" delay={200} duration={700}>
+
+           <p className="text-gray-600 text-base sm:text-lg leading-relaxed">
             Explore a selection of creative, printing, and branding
             projects. Every project represents an opportunity to
             turn an idea into something meaningful.
           </p>
+
+         </ScrollReveal>
 
         </div>
       </div>
@@ -144,7 +157,9 @@ export const Portfolio = () => {
 
       <div className="max-w-7xl mx-auto px-5 lg:px-10 pt-12">
 
-        <div className="flex flex-wrap justify-center gap-3">
+        <ScrollReveal direction="up" delay={300} duration={800}>
+
+          <div className="flex flex-wrap justify-center gap-3">
 
           {/* NOTE 5:
               We use map() to create a button for each category.
@@ -172,6 +187,8 @@ export const Portfolio = () => {
           ))}
 
         </div>
+
+        </ScrollReveal>
       </div>
 
 
@@ -200,7 +217,9 @@ export const Portfolio = () => {
             >
 
               {/* Project image */}
-              <div className="relative h-64 sm:h-72 overflow-hidden bg-gray-100">
+              <ScrollReveal direction="up" delay={50} duration={500}>
+
+                <div className="relative h-64 sm:h-72 overflow-hidden bg-gray-100">
 
                 <img
                   src={project.image}
@@ -225,8 +244,13 @@ export const Portfolio = () => {
               </div>
 
 
+              </ScrollReveal>
+
               {/* Project information */}
-              <div className="p-6">
+             
+             <ScrollReveal direction="up" delay={100} duration={600}>
+
+               <div className="p-6">
 
                 <h3 className="text-xl font-bold text-[#14213d] mb-3">
                   {project.title}
@@ -238,6 +262,8 @@ export const Portfolio = () => {
 
               </div>
 
+
+             </ScrollReveal>
             </article>
 
           ))}
@@ -276,20 +302,34 @@ export const Portfolio = () => {
 
       <div className="max-w-7xl mx-auto px-5 lg:px-10 pb-20">
 
-        <div className="bg-[#14213d] rounded-3xl p-8 sm:p-12 text-center">
+        <ScrollReveal direction="up" delay={50} duration={400}>
 
-          <p className="text-orange-300 uppercase tracking-widest text-sm font-bold mb-3">
+          <div className="bg-[#14213d] rounded-3xl p-8 sm:p-12 text-center">
+
+          <ScrollReveal direction="up" delay={100} duration={500}>
+
+            <p className="text-orange-300 uppercase tracking-widest text-sm font-bold mb-3">
             Have Something in Mind?
           </p>
 
-          <h2 className="text-white text-2xl sm:text-4xl font-extrabold mb-5">
+          </ScrollReveal>
+
+          <ScrollReveal direction="up" delay={200} duration={600}>
+
+            <h2 className="text-white text-2xl sm:text-4xl font-extrabold mb-5">
             Let's Work on Your Next Project.
           </h2>
 
-          <p className="text-gray-300 max-w-2xl mx-auto leading-relaxed mb-8">
+          </ScrollReveal>
+
+          <ScrollReveal direction="up" delay={300} duration={700}>
+
+            <p className="text-gray-300 max-w-2xl mx-auto leading-relaxed mb-8">
             Whether you need printing, branding, or creative design,
             let's discuss your next project.
           </p>
+          
+          </ScrollReveal>
 
           <Link
             to="/contact"
@@ -300,6 +340,7 @@ export const Portfolio = () => {
           </Link>
 
         </div>
+        </ScrollReveal>
 
       </div>
 
