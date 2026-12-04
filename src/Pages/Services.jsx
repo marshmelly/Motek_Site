@@ -10,6 +10,7 @@ import {
   Package,
   ArrowRight,
 } from 'lucide-react'
+import { ScrollReveal } from './ScrollReveal'
 
 export const Services = () => {
 
@@ -80,21 +81,33 @@ export const Services = () => {
 
         <div className="max-w-3xl mx-auto text-center">
 
-          <p className="text-[#e78625] uppercase tracking-widest font-bold text-sm mb-4">
+          <ScrollReveal delay={100} duration={300}>
+
+            <p className="text-[#e78625] uppercase tracking-widest font-bold text-sm mb-4">
             What We Do
           </p>
 
+          </ScrollReveal>
+
           {/* NOTE 3:
               Change this heading to rename the section title. */}
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#14213d] leading-tight mb-5">
+          <ScrollReveal delay={200} duration={400}>
+
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#14213d] leading-tight mb-5">
             Our Services
           </h1>
 
-          <p className="text-gray-600 text-base sm:text-lg leading-relaxed">
+          </ScrollReveal>
+
+          <ScrollReveal delay={300} duration={500}>
+
+            <p className="text-gray-600 text-base sm:text-lg leading-relaxed">
             We provide printing, design, and branding solutions
             to help businesses and individuals bring their ideas
             to life.
           </p>
+
+          </ScrollReveal>
 
         </div>
       </div>
@@ -111,7 +124,9 @@ export const Services = () => {
             Mobile = 1 column
             Tablet = 2 columns
             Desktop = 3 columns */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+        <ScrollReveal delay={400} duration={600}>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
 
           {/* NOTE 5:
               map() creates a card for every service in the array.
@@ -173,6 +188,8 @@ export const Services = () => {
           })}
 
         </div>
+
+        </ScrollReveal>
       </div>
 
 
