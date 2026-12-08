@@ -1,7 +1,7 @@
 
 import { FaFacebookF, FaInstagram, FaTiktok } from "react-icons/fa6";
 import { ArrowUp } from "lucide-react";
-import motekWhite from '../assets/Motek Logo White.png'
+import motekWhite from '../assets/MotekWhite.png'
 
 export const Footer = () => {
 
