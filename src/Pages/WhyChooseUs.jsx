@@ -6,6 +6,7 @@ import {
   HeartHandshake,
   ArrowRight,
 } from 'lucide-react'
+import { ScrollReveal } from './ScrollReveal'
 
 export const WhyChooseUs = () => {
 
@@ -61,20 +62,33 @@ export const WhyChooseUs = () => {
         {/* SECTION HEADER */}
         <div className="max-w-3xl mb-14">
 
-          <p className="text-orange-300 uppercase tracking-widest font-bold text-sm mb-4">
+          <ScrollReveal delay={50} duration={200}>
+
+            <p className="text-orange-300 uppercase tracking-widest font-bold text-sm mb-4">
             The Motek Difference
           </p>
 
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight mb-6">
+          </ScrollReveal>
+
+
+          <ScrollReveal delay={100} duration={300}>
+
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight mb-6">
             Why Choose
             <span className="text-[#e78625]"> Motek Inventions?</span>
           </h2>
 
-          <p className="text-gray-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+          </ScrollReveal>
+
+          <ScrollReveal delay={150} duration={400}>
+
+            <p className="text-gray-300 text-base sm:text-lg leading-relaxed max-w-2xl">
             We combine creativity, quality, and a customer-focused
             approach to deliver printing and branding solutions
             that help you stand out.
           </p>
+          
+          </ScrollReveal>
 
         </div>
 

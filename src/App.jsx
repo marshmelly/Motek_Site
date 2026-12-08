@@ -6,6 +6,7 @@ import { About } from './Pages/About'
 import { Services } from './Pages/Services'
 import { Portfolio} from './Pages/Portfolio'
 import { Contact} from './Pages/Contact'
+import { Footer } from './Pages/Footer'
 
 
 function App() {
@@ -24,7 +25,7 @@ function App() {
     <Route path="/portfolio" element={<Portfolio />} />
     <Route path="/contact" element={<Contact />} />
    </Routes>
-   
+   <Footer />
    </BrowserRouter>
    
     </>

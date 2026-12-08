@@ -199,10 +199,14 @@ export const Services = () => {
 
       <div className="max-w-7xl mx-auto px-5 lg:px-10 pb-20">
 
-        <div className="bg-[#14213d] rounded-3xl p-8 sm:p-12 lg:p-14 flex flex-col lg:flex-row items-center justify-between gap-8">
+        <ScrollReveal delay={500} duration={700}>
+
+          <div className="bg-[#14213d] rounded-3xl p-8 sm:p-12 lg:p-14 flex flex-col lg:flex-row items-center justify-between gap-8">
 
           {/* CTA text */}
-          <div className="max-w-2xl text-center lg:text-left">
+          <ScrollReveal delay={600} duration={800}>
+
+            <div className="max-w-2xl text-center lg:text-left">
 
             <p className="text-orange-300 uppercase tracking-widest font-bold text-sm mb-3">
               Have a Project in Mind?
@@ -219,8 +223,12 @@ export const Services = () => {
 
           </div>
 
+          </ScrollReveal>
+
           {/* CTA button */}
-          <Link
+          <ScrollReveal delay={700}  direction="right" duration={900}>
+
+            <Link
             to="/contact"
             className="shrink-0 inline-flex items-center justify-center gap-3 bg-[#e78625] hover:bg-[#cf741d] text-white px-7 py-4 rounded-md font-semibold transition-all duration-300"
           >
@@ -228,7 +236,11 @@ export const Services = () => {
             <ArrowRight size={19} />
           </Link>
 
+          </ScrollReveal>
+
         </div>
+
+        </ScrollReveal>
       </div>
 
     </section>

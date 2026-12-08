@@ -1,5 +1,6 @@
 
 import { Quote, ArrowRight } from 'lucide-react'
+import { ScrollReveal } from './ScrollReveal'
 
 export const Testimonials = () => {
 
@@ -16,23 +17,23 @@ export const Testimonials = () => {
     {
       id: 1,
       quote:
-        'Insert an authentic customer review describing the quality of work and their experience with Motek Inventions.',
-      name: 'Client Name',
-      role: 'Business Owner',
+        'We loved how Motek Inventions handled our project from start to finish. Their team was professional, creative, and delivered exactly what we needed. They are our reliable branding partners',
+      name: 'Mimosa Homes LTD',
+      role: 'Real Estate Company',
     },
     {
       id: 2,
       quote:
-        'Insert genuine customer feedback about the printing, branding, or design service they received.',
-      name: 'Client Name',
+        'Once we started working with Motek Inventions, we knew we had made the right choice. Their attention to detail and commitment to excellence set them apart.',
+      name: 'Brenda Musyoka',
       role: 'Corporate Client',
     },
     {
       id: 3,
       quote:
-        'Insert a real testimonial describing why the customer would recommend Motek Inventions.',
-      name: 'Client Name',
-      role: 'Customer',
+        'They truly understand our brand and deliver exceptional results every time. We are grateful to have them as our design partners.',
+      name: 'Jesse James',
+      role: 'Marketing Director',
     },
   ]
 
@@ -50,19 +51,31 @@ export const Testimonials = () => {
 
         <div className="text-center max-w-3xl mx-auto mb-14">
 
-          <p className="text-[#e78625] uppercase tracking-widest font-bold text-sm mb-4">
+        <ScrollReveal delay={100} duration={300}>
+
+            <p className="text-[#e78625] uppercase tracking-widest font-bold text-sm mb-4">
             Client Experiences
           </p>
 
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#14213d] leading-tight mb-5">
+        </ScrollReveal>
+
+          <ScrollReveal delay={200} duration={400}>
+
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#14213d] leading-tight mb-5">
             What Our Clients Say
           </h2>
 
-          <p className="text-gray-600 text-base sm:text-lg leading-relaxed">
+          </ScrollReveal>
+
+          <ScrollReveal delay={300} duration={500}>
+
+            <p className="text-gray-600 text-base sm:text-lg leading-relaxed">
             We value every client and every project. Here's where
             we showcase feedback from people we've had the
             opportunity to work with.
           </p>
+
+          </ScrollReveal>
 
         </div>
 
@@ -76,7 +89,9 @@ export const Testimonials = () => {
             md:grid-cols-2 = two cards per row on tablet
             lg:grid-cols-3 = three cards per row on desktop */}
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+        <ScrollReveal delay={400} duration={600}>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
 
           {testimonials.map((testimonial) => (
 
@@ -144,6 +159,8 @@ export const Testimonials = () => {
 
         </div>
 
+        </ScrollReveal>
+
 
         {/* =====================================
             PART 4: CONTACT CTA
@@ -151,17 +168,26 @@ export const Testimonials = () => {
 
         <div className="text-center mt-14">
 
-          <p className="text-[#14213d] font-semibold mb-5">
+         <ScrollReveal delay={500} duration={700}>
+
+           <p className="text-[#14213d] font-semibold mb-5">
             Ready to experience our services?
           </p>
 
-          <a
+
+         </ScrollReveal>
+          
+          <ScrollReveal delay={600} duration={800}>
+
+            <a
             href="/contact"
             className="inline-flex items-center gap-3 bg-[#e78625] hover:bg-[#cf741d] text-white px-7 py-4 rounded-md font-semibold transition-all duration-300"
           >
             Start Your Project
             <ArrowRight size={18} />
           </a>
+          
+          </ScrollReveal>
 
         </div>
 

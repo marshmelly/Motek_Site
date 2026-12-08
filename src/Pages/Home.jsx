@@ -16,6 +16,7 @@ import { Services } from './Services'
 import { Portfolio } from './Portfolio'
 import { WhyChooseUs } from './WhyChooseUs'
 import { Testimonials } from './Testimonials'
+import { Contact } from './Contact'
 
 // Main Home component
 export const Home = () => {
@@ -38,6 +39,9 @@ export const Home = () => {
 
       {/* 6. Testimonials - Feedback from clients */}
       <Testimonials />
+
+      {/* 7. Contact - How to reach Motek Inventions */}
+      <Contact />
     </>
   )
 }

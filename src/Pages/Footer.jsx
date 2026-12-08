@@ -1,12 +1,7 @@
 
-import {
-  Facebook,
-  Instagram,
-  Linkedin,
-  ArrowUp,
-} from 'lucide-react'
-
-import motekLogo from '../assets/motek-logo-navbar.webp'
+import { FaFacebookF, FaInstagram, FaTiktok } from "react-icons/fa6";
+import { ArrowUp } from "lucide-react";
+import motekWhite from '../assets/Motek Logo White.png'
 
 export const Footer = () => {
 
@@ -45,7 +40,7 @@ export const Footer = () => {
 
             <a href="#home" aria-label="Motek Inventions home">
               <img
-                src={motekLogo}
+                src={motekWhite}
                 alt="Motek Inventions"
                 className="w-36 object-contain mb-6"
               />
@@ -64,7 +59,7 @@ export const Footer = () => {
                 aria-label="Facebook - add official link"
                 className="bg-white/10 hover:bg-[#e78625] p-3 rounded-full transition-colors"
               >
-                <Facebook size={18} />
+                <FaFacebookF />
               </a>
 
               <a
@@ -72,15 +67,15 @@ export const Footer = () => {
                 aria-label="Instagram - add official link"
                 className="bg-white/10 hover:bg-[#e78625] p-3 rounded-full transition-colors"
               >
-                <Instagram size={18} />
+                <FaInstagram />
               </a>
 
               <a
                 href="#"
-                aria-label="LinkedIn - add official link"
+                aria-label="TikTok - add official link"
                 className="bg-white/10 hover:bg-[#e78625] p-3 rounded-full transition-colors"
               >
-                <Linkedin size={18} />
+                <FaTiktok />
               </a>
 
             </div>

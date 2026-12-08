@@ -154,7 +154,7 @@ Thank you.
                 <div>
                   <h4 className="font-semibold">Email Address</h4>
                   <p className="text-gray-300 text-sm mt-1">
-                    motekinventions@gmail.com
+                    motekinventionsltd@gmail.com
                   </p>
                 </div>
 
