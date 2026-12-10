@@ -20,7 +20,7 @@ import sign from '../assets/Portfolio/3D.png'
 import exflags from '../assets/Portfolio/ExecutiveFlag.jpg'
 import card from '../assets/Portfolio/Card.jpeg'
 import sign2 from '../assets/Portfolio/2DSign.jpg'
-import popup from '../assets/Portfolio/Popup.jpg' 
+import popup from '../assets/Portfolio/PopUp.jpg' 
 import telescopic from '../assets/Portfolio/Telescopic.jpg'
 import teardrop from '../assets/Portfolio/Teardrop.jpg'
 
