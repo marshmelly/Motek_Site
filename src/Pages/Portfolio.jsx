@@ -3,6 +3,28 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ScrollReveal } from "./ScrollReveal"
 import { ArrowUpRight, Image as ImageIcon } from 'lucide-react'
+import print from '../assets/Portfolio/Printing.jpeg'
+import desk from '../assets/Portfolio/DeskOrganizers.jpeg'
+import tent from '../assets/Portfolio/TentBranding.jpeg'
+import tabflag from '../assets/Portfolio/TableFlags.jpeg'
+import uvsign from '../assets/Portfolio/UVSigns.jpeg'
+import extabflags from '../assets/Portfolio/ExecutiveTableFlags.jpeg'
+import standard from '../assets/Portfolio/StandardFlag.jpg'
+import bottle from '../assets/Portfolio/Baridi.jpeg'
+import shirt from '../assets/Portfolio/PoloMockup.jpg'
+import wheel from '../assets/Portfolio/Wheelcovers.jpeg'
+import stand from '../assets/Portfolio/Qs.jpg'
+import poles from '../assets/Portfolio/Poles_square.webp'
+import sianalogo from '../assets/Portfolio/LogoDesign.jpg'
+import sign from '../assets/Portfolio/3D.png'
+import exflags from '../assets/Portfolio/ExecutiveFlag.jpg'
+import card from '../assets/Portfolio/Card.jpeg'
+import sign2 from '../assets/Portfolio/2DSign.jpg'
+import popup from '../assets/Portfolio/Popup1.jpg' 
+import telescopic from '../assets/Portfolio/Telescopic.jpg'
+import banner from '../assets/Portfolio/Banner.jpeg'
+import teardrop from '../assets/Portfolio/Teardrop.jpg'
+
 
 export const Portfolio = () => {
 
@@ -15,10 +37,13 @@ export const Portfolio = () => {
 
   const categories = [
     'All',
+    'Flags',
     'Printing',
     'Branding',
     'Design',
     'Signage',
+    'Banners'
+    
   ]
 
 
@@ -37,49 +62,143 @@ export const Portfolio = () => {
       title: 'Corporate Print Materials',
       category: 'Printing',
       description: 'Professional printed materials for business communication.',
-      image:
-        'https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=1000&q=85',
+      image: print,
     },
     {
       id: 2,
-      title: 'Brand Identity Design',
+      title: 'Executive Desk Organizers',
       category: 'Branding',
-      description: 'A consistent visual identity for a growing business.',
-      image:
-        'https://images.unsplash.com/photo-1634942536790-2534dbd4a4b6?auto=format&fit=crop&w=1000&q=85',
+      description: 'Branded desk organizers for a professional office environment.',
+      image: desk,
     },
     {
       id: 3,
-      title: 'Creative Poster Design',
-      category: 'Design',
-      description: 'Eye-catching artwork for advertising and promotion.',
-      image:
-        'https://images.unsplash.com/photo-1509223197845-458d87318791?auto=format&fit=crop&w=1000&q=85',
+      title: 'Custom Flag Poles',
+      category: 'Flags',
+      description: 'Branded flag poles for outdoor events and promotions.',
+      image: poles,   
     },
     {
       id: 4,
       title: 'Promotional Branding',
       category: 'Branding',
       description: 'Branded materials designed to improve brand visibility.',
-      image:
-        'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1000&q=85',
+      image: bottle,
     },
     {
       id: 5,
-      title: 'Large Format Graphics',
+      title: 'UV Signs and Graphics',
       category: 'Signage',
-      description: 'Large visual graphics for displays and promotion.',
-      image:
-        'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85',
+      description: 'High-quality UV printed signs and graphics for indoor and outdoor use.',
+      image: uvsign,
     },
     {
       id: 6,
-      title: 'Business Stationery',
+      title: 'Branded Polo Shirts',
       category: 'Printing',
       description: 'Printed stationery for a professional business image.',
-      image:
-        'https://images.unsplash.com/photo-1589330694653-ded6df03f754?auto=format&fit=crop&w=1000&q=85',
+      image: shirt,
     },
+    {
+      id: 7,
+      title: 'Table Flags for Events',
+      category: 'Flags',
+      description: 'Eye-catching table flags for events and exhibitions.',
+      image: extabflags,
+    },
+    {
+      id: 8,
+      title: 'Tent Branding for Outdoor Events',
+      category: 'Branding', 
+      description: 'Custom branded tents for outdoor events and promotions.',
+      image: tent,                                
+    },
+    {
+      id: 9,
+      title: 'Wheel Covers for Vehicles',
+      category: 'Branding',
+      description: 'Custom-designed wheel covers for vehicles.',
+      image: wheel,
+
+    },
+    {
+      id: 10,
+      title: 'Table Flags for Corporate Events',
+      category: 'Flags',
+      description: 'Branded table flags for corporate events and meetings.',
+      image: tabflag,
+    },
+    {
+      id: 11,
+      title: 'Poster Design',
+      category: 'Design',
+      description: 'Creative poster design for advertising and promotion.',
+      image: stand,
+    },
+    {
+      id: 12,
+      title: 'Standard Flags',
+      category: 'Flags',
+      description: 'Standard branded flags for general use.',
+      image: standard,
+    },
+    {
+      id: 13,
+      title: 'Logo Design',
+      category: 'Design',
+      description: 'Custom logo design for brand identity.',
+      image: sianalogo,
+    },
+    {
+      id: 14,
+      title: '3D Signage',
+      category: 'Signage',
+      description: 'Three-dimensional signage for enhanced visibility.',
+      image: sign,
+    },
+    {
+      id: 15,
+      title: 'Executve Flags 100 x 150',
+      category: 'Flags',
+      description: 'Branded executive flags for corporate use.',
+      image: exflags,
+    },
+     {
+      id: 16,
+      title: 'Popup Banners',
+      category: 'Banners',
+      description: 'Attention-grabbing popup banners for events and promotions.',
+      image: popup,
+    },
+    {
+      id: 17,
+      title: 'Business Cards',
+      category: 'Printing', 
+      description: 'Custom-designed business cards for professional networking.',
+      image: card,
+    },
+    {
+      id: 18,
+      title: '2D Signage',
+      category: 'Signage',
+      description: 'Modern 2D signage for clear communication.',
+      image: sign2,
+    },
+    {
+      id: 19,
+      title: 'Teardrop Banners',
+      category: 'Banners',
+      description: 'Eye-catching teardrop banners for events and promotions.',
+      image: teardrop,
+    },
+   
+    {
+      id: 20,
+      title: 'Telescopic Banners',
+      category: 'Banners',
+      description: 'Versatile telescopic banners for various promotional needs.',
+      image: telescopic,
+    }
   ]
 
 
@@ -203,7 +322,7 @@ export const Portfolio = () => {
             Tablet: 2 columns
             Desktop: 3 columns */}
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
 
           {/* NOTE 6:
               We map over filteredProjects instead of projects.

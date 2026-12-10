@@ -55,7 +55,9 @@ export const Footer = () => {
             <div className="flex gap-3 mt-6">
 
               <a
-                href="#"
+                href="https://www.facebook.com/motekinventions/"
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="Facebook - add official link"
                 className="bg-white/10 hover:bg-[#e78625] p-3 rounded-full transition-colors"
               >
@@ -63,7 +65,9 @@ export const Footer = () => {
               </a>
 
               <a
-                href="#"
+                href="https://www.instagram.com/_motek_inventions_/"
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="Instagram - add official link"
                 className="bg-white/10 hover:bg-[#e78625] p-3 rounded-full transition-colors"
               >
@@ -71,7 +75,9 @@ export const Footer = () => {
               </a>
 
               <a
-                href="#"
+                href="https://www.tiktok.com/@motek_inventions"
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="TikTok - add official link"
                 className="bg-white/10 hover:bg-[#e78625] p-3 rounded-full transition-colors"
               >
@@ -136,7 +142,7 @@ export const Footer = () => {
             </h3>
 
             <p className="text-gray-300 text-sm leading-relaxed">
-              Nairobi, Kenya
+              Nairobi, Moi Avenue, Lake Turkana Business Center, Opposite Smoothers Dishes, Shop G3.
             </p>
 
             <a

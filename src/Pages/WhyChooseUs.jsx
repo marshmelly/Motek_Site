@@ -98,7 +98,9 @@ export const WhyChooseUs = () => {
             Mobile  = 1 column
             Tablet  = 2 columns
             Desktop = 4 columns */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <ScrollReveal delay={200} duration={500}>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
 
           {/* NOTE 4:
               map() generates a benefit card for every
@@ -140,23 +142,33 @@ export const WhyChooseUs = () => {
 
         </div>
 
+        </ScrollReveal>
+
 
         {/* NOTE 5:
             CTA = Call To Action.
             This encourages visitors to take the next step. */}
         <div className="mt-14 flex flex-col sm:flex-row items-center justify-between gap-6 border-t border-white/10 pt-10">
 
-          <p className="text-gray-300 text-lg">
+          <ScrollReveal delay={250} direction='left' duration={600}>
+
+            <p className="text-gray-300 text-lg">
             Looking for a reliable creative and printing partner?
           </p>
 
-          <a
+          </ScrollReveal>
+
+          <ScrollReveal delay={300} direction='right' duration={700}>
+
+            <a
             href="/contact"
             className="inline-flex items-center gap-3 bg-[#e78625] hover:bg-[#cf741d] text-white px-7 py-4 rounded-md font-semibold transition-all duration-300"
           >
             Talk to Us
             <ArrowRight size={18} />
           </a>
+
+          </ScrollReveal>
 
         </div>
 
