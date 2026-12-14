@@ -61,6 +61,7 @@ export const Portfolio = () => {
       title: 'Corporate Print Materials',
       category: 'Printing',
       description: 'Professional printed materials for business communication.',
+      Price: 'Ksh 700 per meter',
       image: print,
     },
     {
@@ -68,6 +69,7 @@ export const Portfolio = () => {
       title: 'Executive Desk Organizers',
       category: 'Branding',
       description: 'Branded desk organizers for a professional office environment.',
+      Price: 'Ksh 8500',
       image: desk,
     },
     {
@@ -75,6 +77,7 @@ export const Portfolio = () => {
       title: 'Custom Flag Poles',
       category: 'Flags',
       description: 'Branded flag poles for outdoor events and promotions.',
+      Price: 'Ksh 10,500',
       image: poles,   
     },
     {
@@ -82,6 +85,7 @@ export const Portfolio = () => {
       title: 'Promotional Branding',
       category: 'Branding',
       description: 'Branded materials designed to improve brand visibility.',
+      Price: 'Ksh 500 per meter',
       image: bottle,
     },
     {
@@ -89,6 +93,7 @@ export const Portfolio = () => {
       title: 'UV Signs and Graphics',
       category: 'Signage',
       description: 'High-quality UV printed signs and graphics for indoor and outdoor use.',
+      Price: 'Ksh 5000',
       image: uvsign,
     },
     {
@@ -96,6 +101,7 @@ export const Portfolio = () => {
       title: 'Branded Polo Shirts',
       category: 'Printing',
       description: 'Printed stationery for a professional business image.',
+      Price: 'Ksh 1,200',
       image: shirt,
     },
     {
@@ -103,6 +109,7 @@ export const Portfolio = () => {
       title: 'Table Flags for Events',
       category: 'Flags',
       description: 'Eye-catching table flags for events and exhibitions.',
+      Price: 'Ksh 2,850',
       image: extabflags,
     },
     {
@@ -110,6 +117,7 @@ export const Portfolio = () => {
       title: 'Tent Branding for Outdoor Events',
       category: 'Branding', 
       description: 'Custom branded tents for outdoor events and promotions.',
+      Price: 'Ksh 79,000',
       image: tent,                                
     },
     {
@@ -117,6 +125,7 @@ export const Portfolio = () => {
       title: 'Wheel Covers for Vehicles',
       category: 'Branding',
       description: 'Custom-designed wheel covers for vehicles.',
+      Price: 'Ksh 2,700',
       image: wheel,
 
     },
@@ -125,6 +134,7 @@ export const Portfolio = () => {
       title: 'Table Flags for Corporate Events',
       category: 'Flags',
       description: 'Branded table flags for corporate events and meetings.',
+      Price: 'Ksh 550',
       image: tabflag,
     },
     {
@@ -132,6 +142,7 @@ export const Portfolio = () => {
       title: 'Poster Design',
       category: 'Design',
       description: 'Creative poster design for advertising and promotion.',
+      Price: 'Ksh 1,500',
       image: stand,
     },
     {
@@ -139,6 +150,7 @@ export const Portfolio = () => {
       title: 'Standard Flags',
       category: 'Flags',
       description: 'Standard branded flags for general use.',
+      Price: 'Ksh 2,850',
       image: standard,
     },
     {
@@ -146,6 +158,7 @@ export const Portfolio = () => {
       title: 'Logo Design',
       category: 'Design',
       description: 'Custom logo design for brand identity.',
+      Price: 'Ksh 1,500',
       image: sianalogo,
     },
     {
@@ -153,6 +166,7 @@ export const Portfolio = () => {
       title: '3D Signage',
       category: 'Signage',
       description: 'Three-dimensional signage for enhanced visibility.',
+      Price: 'Ksh 45,000',
       image: sign,
     },
     {
@@ -160,6 +174,7 @@ export const Portfolio = () => {
       title: 'Executve Flags 100 x 150',
       category: 'Flags',
       description: 'Branded executive flags for corporate use.',
+      Price: 'Ksh 4,500',
       image: exflags,
     },
      {
@@ -167,6 +182,7 @@ export const Portfolio = () => {
       title: 'Popup Banners',
       category: 'Banners',
       description: 'Attention-grabbing popup banners for events and promotions.',
+      Price: 'Ksh 10,500',
       image: popup,
     },
     {
@@ -174,6 +190,7 @@ export const Portfolio = () => {
       title: 'Business Cards',
       category: 'Printing', 
       description: 'Custom-designed business cards for professional networking.',
+      Price: 'Ksh 1,200',
       image: card,
     },
     {
@@ -181,6 +198,7 @@ export const Portfolio = () => {
       title: '2D Signage',
       category: 'Signage',
       description: 'Modern 2D signage for clear communication.',
+      Price: 'Ksh 15,000',
       image: sign2,
     },
     {
@@ -188,6 +206,7 @@ export const Portfolio = () => {
       title: 'Teardrop Banners',
       category: 'Banners',
       description: 'Eye-catching teardrop banners for events and promotions.',
+      Price: 'Ksh 7,500',
       image: teardrop,
     },
    
@@ -196,6 +215,7 @@ export const Portfolio = () => {
       title: 'Telescopic Banners',
       category: 'Banners',
       description: 'Versatile telescopic banners for various promotional needs.',
+      Price: 'Ksh 7,500',
       image: telescopic,
     }
   ]
@@ -364,24 +384,41 @@ export const Portfolio = () => {
 
               </ScrollReveal>
 
-              {/* Project information */}
              
-             <ScrollReveal direction="up" delay={100} duration={600}>
+{/* Project information */}
 
-               <div className="p-6">
+<ScrollReveal direction="up" delay={100} duration={600}>
 
-                <h3 className="text-xl font-bold text-[#14213d] mb-3">
-                  {project.title}
-                </h3>
+  <div className="p-6">
 
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  {project.description}
-                </p>
+    <h3 className="text-xl font-bold text-[#14213d] mb-3">
+      {project.title}
+    </h3>
 
-              </div>
+    <p className="text-gray-600 text-sm leading-relaxed mb-4">
+      {project.description}
+    </p>
 
+    {/* Project Price */}
 
-             </ScrollReveal>
+    {project.Price && (
+      <div className="border-t border-gray-100 pt-4 mt-3 flex items-center justify-between">
+
+        <span className="text-sm font-medium text-gray-500">
+          Price
+        </span>
+
+        <span className="text-lg font-bold text-[#e78625]">
+          {project.Price}
+        </span>
+
+      </div>
+    )}
+
+  </div>
+
+</ScrollReveal>
+
             </article>
 
           ))}

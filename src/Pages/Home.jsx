@@ -25,14 +25,14 @@ export const Home = () => {
       {/* 1. Hero - The first section visitors see */}
       <Hero />
 
-      {/* 2. About - Introduction to Motek Inventions */}
+      {/* 2. Portfolio - Previous design and printing work */}
+      <Portfolio />
+
+      {/* 3. About - Introduction to Motek Inventions */}
       <About />
 
-      {/* 3. Services - What Motek offers */}
-      <Services />
-
-      {/* 4. Portfolio - Previous design and printing work */}
-      <Portfolio />
+      {/* 4. Services - What Motek offers */}
+      <Services />    
 
       {/* 5. Why Choose Us - Reasons to work with Motek */}
       <WhyChooseUs />
